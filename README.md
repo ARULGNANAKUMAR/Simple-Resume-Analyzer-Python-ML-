@@ -1,21 +1,21 @@
-# 🧠 Simple Resume Analyzer (Python ML)
+#  Simple Resume Analyzer (Python ML)
 
 A beginner-friendly Machine Learning project that predicts job roles from resume text using TF-IDF and Naive Bayes.
 
-## 🚀 Features
+##  Features
 
 * Predicts job role from resume text
 * Uses simple ML (no deep learning)
 * Beginner friendly
 * Easy to extend
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * Python
 * Scikit-learn
 * Pandas
 
-## 📂 Project Structure
+##  Project Structure
 
 resume-analyzer/
 │
@@ -23,17 +23,17 @@ resume-analyzer/
 └── README.md
 
 
-## ⚡ Installation
+##  Installation
 bash
 pip install scikit-learn pandas
 
-## ▶️ Run the Project
+##  Run the Project
 bash
 python resume_analyzer.py
 
 Paste your resume text when prompted.
 
-## 🧪 Example
+##  Example
 
 **Input**
 
@@ -42,13 +42,13 @@ Python machine learning deep learning NLP
 **Output**
 Predicted Role: Data Scientist
 
-## 🧠 How it Works
+##  How it Works
 
 1. Converts resume text into numerical features using TF-IDF
 2. Trains a Naive Bayes classifier
 3. Predicts job role from new resume input
 
-## 🔥 Future Improvements
+##  Future Improvements
 
 * PDF Resume Upload
 * Resume Scoring
@@ -56,7 +56,7 @@ Predicted Role: Data Scientist
 * Resume vs Job Matching
 * AI-powered skill extraction
 
-## ⭐ Use Cases
+##  Use Cases
 
 * Student projects
 * Hackathons
